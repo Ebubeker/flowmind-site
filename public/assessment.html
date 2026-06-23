@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<title>Get your free AI assessment — Flowmind</title>
+<meta name="description" content="Tell me about your business and I'll send back the 2 or 3 tasks worth automating with AI, and what each one would save you. Free." />
+<link rel="canonical" href="https://flowmind.beker.dev/assessment.html" />
+<meta name="theme-color" content="#0A1B5E" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Flowmind" />
+<meta property="og:title" content="Get your free AI assessment — Flowmind" />
+<meta property="og:description" content="Tell me about your business and I'll send back the tasks worth automating, and what each would save you. Free." />
+<meta property="og:url" content="https://flowmind.beker.dev/assessment.html" />
+<meta property="og:image" content="https://flowmind.beker.dev/assets/hero-neptune.png" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<link rel="icon" type="image/png" href="/assets/flowmind-logo.png" />
+<link rel="icon" type="image/png" href="/assets/flowmind-logo.png" media="(prefers-color-scheme: light)" />
+<link rel="icon" type="image/png" href="/assets/flowmind-logo-white.png" media="(prefers-color-scheme: dark)" />
+<link rel="apple-touch-icon" href="/assets/flowmind-logo.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body class="form-page">
+
+<nav id="nav">
+  <div class="wrap">
+    <a href="/" class="brand"><img src="/assets/flowmind-logo.png" alt="Flowmind" />Flowmind</a>
+    <a href="/" class="back">&larr; Back to home</a>
+  </div>
+</nav>
+
+<main class="form-main">
+  <div class="wrap">
+    <div class="form-head">
+      <h1>Get your free AI assessment</h1>
+      <p>Tell me about your business and I'll send back the 2 or 3 tasks worth automating, and what each would save you. Free, usually within a day.</p>
+    </div>
+
+    <div class="card">
+      <form id="assessment-form" novalidate>
+        <!-- honeypot: real people leave this empty -->
+        <input type="text" name="company_extra" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true" />
+
+        <div class="frow">
+          <div class="field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" required placeholder="Jane Smith" />
+          </div>
+          <div class="field">
+            <label for="business">Business name</label>
+            <input id="business" name="business" type="text" required placeholder="Smith &amp; Co" />
+          </div>
+        </div>
+
+        <div class="frow">
+          <div class="field">
+            <label for="website">Website <span class="opt">(optional)</span></label>
+            <input id="website" name="website" type="url" placeholder="https://" />
+          </div>
+          <div class="field">
+            <label for="team">How many people work there?</label>
+            <select id="team" name="team" required>
+              <option value="" disabled selected>Choose one</option>
+              <option>Just me</option>
+              <option>2-5</option>
+              <option>6-20</option>
+              <option>21-50</option>
+              <option>50+</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="does">What does your business do?</label>
+          <input id="does" name="does" type="text" required placeholder="One line is fine" />
+        </div>
+
+        <div class="field">
+          <label>How do customers usually reach you?</label>
+          <div class="chips" id="channels">
+            <label class="chip-opt"><input type="checkbox" name="channels" value="Phone calls"> Phone calls</label>
+            <label class="chip-opt"><input type="checkbox" name="channels" value="Website form"> Website form</label>
+            <label class="chip-opt"><input type="checkbox" name="channels" value="Email"> Email</label>
+            <label class="chip-opt"><input type="checkbox" name="channels" value="Walk-ins"> Walk-ins</label>
+            <label class="chip-opt"><input type="checkbox" name="channels" value="Social or DMs"> Social or DMs</label>
+            <label class="chip-opt"><input type="checkbox" name="channels" value="Referrals"> Referrals</label>
+            <label class="chip-opt"><input type="checkbox" name="channels" value="Other"> Other</label>
+          </div>
+          <div class="err" id="channels-err">Pick at least one.</div>
+        </div>
+
+        <div class="field">
+          <label for="tools">What tools do you use day to day? <span class="opt">(optional)</span></label>
+          <input id="tools" name="tools" type="text" placeholder="Booking, CRM, spreadsheets, email, accounting, POS..." />
+        </div>
+
+        <div class="field">
+          <label for="task">What repetitive task eats the most time each week?</label>
+          <textarea id="task" name="task" required placeholder="The thing you wish you didn't have to do"></textarea>
+        </div>
+
+        <div class="field">
+          <label for="hours">Roughly how many hours a week does that take, and who does it? <span class="opt">(optional)</span></label>
+          <input id="hours" name="hours" type="text" placeholder="A rough number is fine" />
+        </div>
+
+        <div class="field">
+          <label for="email">Your email</label>
+          <input id="email" name="email" type="email" required placeholder="you@business.com" />
+          <div class="hint">Where I'll send the assessment.</div>
+        </div>
+
+        <div class="submit-wrap">
+          <button type="submit" id="submit-btn" class="btn btn-primary"><span class="spinner"></span>Send me my free assessment</button>
+          <p class="reassure">Free, and I read every one myself.</p>
+        </div>
+      </form>
+
+      <div class="success" id="success">
+        <div class="tick">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><path d="M5 12l5 5L20 6" stroke="#1456F5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h2>Got it.</h2>
+        <p>I'll take a look and email you back, usually within a day.</p>
+        <a href="/" class="btn btn-primary">Back to home</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a href="/" class="brand"><img src="/assets/flowmind-logo.png" alt="" />Flowmind</a>
+    <div>&copy; 2026 Flowmind &middot; <a href="/">Home</a> &middot; <a href="mailto:rexha@beker.dev">rexha@beker.dev</a></div>
+  </div>
+</footer>
+
+<script src="/js/assessment.js" defer></script>
+</body>
+</html>

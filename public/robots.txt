@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# AI answer engines are welcome to read and cite this site
+User-agent: GPTBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://flowmind.beker.dev/sitemap.xml

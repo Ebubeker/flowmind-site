@@ -1,0 +1,17 @@
+{
+  "name": "flowmind-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Flowmind marketing site + free AI assessment endpoint (vanilla, no framework)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --env-file=.env server.js"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.14"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
